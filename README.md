@@ -12,6 +12,8 @@ The MiDrive source is private. This repository holds only the public issue track
 
 ## How issues are handled
 
+- **Car not fully supported?** Run the compatibility scan on MiDrive Manager's Support tab and press
+  *Send to MiDrive*. It opens a *Compatibility scan* issue; drag the `midrive-compat-….json` file in.
 - Each issue gets an `app:<Id>` label so the website can list known issues and fixes per app.
 - An issue closed as *completed* shows on the website as **Fixed**; the release that fixed it is named in the closing comment.
 - [MiDrive Supporters](https://www.patreon.com/c/MiDrive) (£3 a month on Patreon) get priority support. Everyone gets safety and crash fixes at the same time.

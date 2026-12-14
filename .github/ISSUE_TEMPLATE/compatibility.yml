@@ -1,0 +1,43 @@
+name: Compatibility scan
+description: Send the scan from MiDrive Manager so we can add support for your car.
+title: "Compatibility scan: "
+labels: [compatibility]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for scanning your car. MiDrive Manager filled in most of this form.
+        Please drag the **midrive-compat-….json** file from the Manager's Reports folder into the box at the bottom before you submit.
+        The scan only reads your car. The VIN and serial numbers are never read, and anything that looks personal is removed before the file is written.
+  - type: input
+    id: car
+    attributes:
+      label: Car
+      description: Model, year, engine and gearbox, and any tune
+      placeholder: 2018 M4 Competition, S55, DCT, bootmod3
+    validations:
+      required: true
+  - type: textarea
+    id: missing
+    attributes:
+      label: What doesn't work yet? (optional)
+      description: Which apps show blanks or wrong values on your car
+  - type: input
+    id: screen
+    attributes:
+      label: Screen size
+  - type: input
+    id: firmware
+    attributes:
+      label: Head unit firmware
+  - type: input
+    id: version
+    attributes:
+      label: MiDrive Manager version
+  - type: textarea
+    id: report
+    attributes:
+      label: Scan summary and file
+      description: Drag the midrive-compat-….json file here.
+    validations:
+      required: true
